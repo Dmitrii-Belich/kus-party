@@ -1,0 +1,18 @@
+@font-face{font-family:Russo;src:url(vendor/russo-one-cyrillic-400-normal.woff2);unicode-range:U+0400-052F}
+@font-face{font-family:Russo;src:url(vendor/russo-one-latin-400-normal.woff2);unicode-range:U+0000-024F}
+*{box-sizing:border-box}
+body{margin:0;color:#fff9e9;font:600 16px/1.35 system-ui,sans-serif;background:radial-gradient(#fff2 1.1px,transparent 1.6px) 0 0/19px 19px,radial-gradient(ellipse at 50% 37%,#9861ff,#6945ed 56%,#5135cd)}
+main{display:grid;place-items:center;min-height:100svh;padding:24px}
+#gate{width:min(100%,370px);min-width:0;text-align:center}
+img{transform:rotate(-9deg);width:min(140px,22svh);height:auto}
+h1{font:400 72px/1 Russo,sans-serif;margin:0;text-transform:uppercase;transform:rotate(-5deg);-webkit-text-stroke:5px #201934;paint-order:stroke fill;text-shadow:0 6px #201934}
+p{margin:24px auto 28px;max-width:330px}
+label{text-align:left;display:block;padding:0 5px 8px}
+input,#unlock{background:#fff9e9;display:block;width:100%;padding:16px 13px;border:3px solid #201934;border-radius:17px;box-shadow:0 5px #201934;color:#201934;font:bold clamp(14px,4.2vw,18px) monospace}
+input{padding-right:44px;font-size:16px}
+#unlock{background:#ffdc47;font:400 20px Russo,sans-serif;margin:22px 0;cursor:pointer}
+.field{position:relative}
+#show{color:#201934;background:none;border:0;width:46px;padding:10px;position:absolute;top:3px;right:3px;bottom:3px}
+#show[aria-pressed=true]{color:#6844ea}
+small{display:block;min-height:42px}
+#unlock:active{transform:translateY(4px);box-shadow:none}
