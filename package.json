@@ -1,0 +1,7 @@
+{
+  "name":"kus-party",
+  "type":"module",
+  "private":true,
+  "scripts":{"test":"node --test test.mjs"},
+  "devDependencies":{"nostr-tools":"2.27.0","qrcode-generator":"2.0.4"}
+}
