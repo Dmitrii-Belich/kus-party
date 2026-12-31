@@ -36,7 +36,7 @@
     if(btn.disabled)return
     btn.disabled=true;status.textContent='Открываем…'
     try{
-      const data=new TextEncoder().encode(input.value.trim().replace(/[-\s]/g,'').toUpperCase())
+      const data=new TextEncoder().encode(input.value.trim())
       const material=await crypto.subtle.importKey('raw',data,'PBKDF2',false,['deriveBits'])
       const raw=await crypto.subtle.deriveBits({name:'PBKDF2',salt:buf.slice(0,16),iterations:600000,hash:'SHA-256'},material,256)
       await enter(raw)
